@@ -1,0 +1,14 @@
+C:\Users\Nahuel_Correa\Projects\mouse-idle\bin\Debug\net10.0-windows\MouseIdle.exe
+C:\Users\Nahuel_Correa\Projects\mouse-idle\bin\Debug\net10.0-windows\MouseIdle.deps.json
+C:\Users\Nahuel_Correa\Projects\mouse-idle\bin\Debug\net10.0-windows\MouseIdle.runtimeconfig.json
+C:\Users\Nahuel_Correa\Projects\mouse-idle\bin\Debug\net10.0-windows\MouseIdle.dll
+C:\Users\Nahuel_Correa\Projects\mouse-idle\bin\Debug\net10.0-windows\MouseIdle.pdb
+C:\Users\Nahuel_Correa\Projects\mouse-idle\obj\Debug\net10.0-windows\MouseIdle.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Nahuel_Correa\Projects\mouse-idle\obj\Debug\net10.0-windows\MouseIdle.AssemblyInfoInputs.cache
+C:\Users\Nahuel_Correa\Projects\mouse-idle\obj\Debug\net10.0-windows\MouseIdle.AssemblyInfo.cs
+C:\Users\Nahuel_Correa\Projects\mouse-idle\obj\Debug\net10.0-windows\MouseIdle.csproj.CoreCompileInputs.cache
+C:\Users\Nahuel_Correa\Projects\mouse-idle\obj\Debug\net10.0-windows\MouseIdle.dll
+C:\Users\Nahuel_Correa\Projects\mouse-idle\obj\Debug\net10.0-windows\refint\MouseIdle.dll
+C:\Users\Nahuel_Correa\Projects\mouse-idle\obj\Debug\net10.0-windows\MouseIdle.pdb
+C:\Users\Nahuel_Correa\Projects\mouse-idle\obj\Debug\net10.0-windows\MouseIdle.genruntimeconfig.cache
+C:\Users\Nahuel_Correa\Projects\mouse-idle\obj\Debug\net10.0-windows\ref\MouseIdle.dll
